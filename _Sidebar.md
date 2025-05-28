@@ -35,4 +35,4 @@
 
 [[QA]]
 
-[[와이어 프레임(https://www.figma.com/board/T9dM5oVh1Gox1FVbHDyriL/%EA%B0%9C%EB%B9%A0%EB%8B%AD?node-id=0-1&p=f&t=lLTvV9ztqWodhwRw-0)]]
+[와이어 프레임] (https://www.figma.com/board/T9dM5oVh1Gox1FVbHDyriL/%EA%B0%9C%EB%B9%A0%EB%8B%AD?node-id=0-1&p=f&t=lLTvV9ztqWodhwRw-0)
