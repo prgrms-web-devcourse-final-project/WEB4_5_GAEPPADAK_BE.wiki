@@ -8,7 +8,7 @@
 
 # [[]]
 
-# [[문서]]
+# 문서
 
 <details>
 <summary>스프린트 기획</summary>
