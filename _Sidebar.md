@@ -15,8 +15,6 @@
 
 [[개발환경 및 기술 스택]]
 
-[[외부 API]]
-
 <details>
 <summary>ADR</summary>
 
