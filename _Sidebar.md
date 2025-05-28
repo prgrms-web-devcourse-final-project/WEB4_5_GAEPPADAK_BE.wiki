@@ -1,7 +1,14 @@
 # 팀 문서
-- [[멤버]]
-- [[팀 규칙]]
-- [[컨벤션]]
+[[멤버]]
+
+[[팀 규칙]]
+<details>
+<summary>컨벤션</summary>
+
+- [[Git Commit Message Convention]]
+- [[Code Convention]]
+- [[Pull Request Convention]]
+</details>
 
 # 프로젝트 문서
 [[기획서]]
