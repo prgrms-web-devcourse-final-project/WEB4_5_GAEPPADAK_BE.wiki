@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h2>🖤 커밋 메시지 컨벤션</h2>
-<p>&lt;aside&gt;
+<p>
 👍</p>
 <h3>1. 커밋 유형 지정</h3>
 <ul>
