@@ -45,7 +45,11 @@
 
 [[외부 API]]
 
-[[ADR]]
+<details>
+<summary>ADR</summary>
+
+- [[]]
+</details>
 
 [[시스템 구성도]]
 
