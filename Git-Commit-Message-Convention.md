@@ -1,7 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><h2>🖤 커밋 메시지 컨벤션</h2>
-<p>
+<!--StartFragment--><h1>Git Commit Message Convention</h1>
+<h2>🖤 커밋 메시지 컨벤션</h2>
+<p>&lt;aside&gt;
 👍</p>
 <h3>1. 커밋 유형 지정</h3>
 <ul>
@@ -58,6 +59,6 @@ remove | 파일을 삭제하는 작업만 수행한 경우
 <ul>
 <li><a href="https://gggimmin-development-technology.tistory.com/18">https://gggimmin-development-technology.tistory.com/18</a></li>
 </ul>
-<!-- notionvc: 8e898110-cfe7-4b93-9bf3-bbc13b55d6a9 --><!--EndFragment-->
+<!-- notionvc: 9ae2c728-6db6-470e-a81e-340249d8a023 --><!--EndFragment-->
 </body>
 </html>
