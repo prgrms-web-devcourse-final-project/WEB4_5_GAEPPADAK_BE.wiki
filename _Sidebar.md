@@ -10,6 +10,22 @@
 - [[Pull Request Convention]]
 </details>
 
+# 협업 문서
+<details>
+<summary>데일리 스크럼</summary>
+
+</details>
+
+<details>
+<summary>회의록</summary>
+
+</details>
+
+<details>
+<summary>BE 멘토링</summary>
+
+</details>
+
 # 프로젝트 문서
 [[기획서]]
 
